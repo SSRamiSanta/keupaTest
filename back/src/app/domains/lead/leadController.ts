@@ -13,12 +13,16 @@ import { responseUtility } from "@core/utilities/responseUtility"
 // @import_types
 
 class LeadController {
-  
-
-  
+    
   private service = new LeadService()
 
   constructor () {}
+
+  public saveLead= async(req: Request, res: Response) => {
+    const { leadData } = req.body;
+    const response = await this.service.saveLead(leadData)
+    return responseUtility.build(res, response)
+    }
 
   public test = async(req: Request, res: Response) => {
     const _params = req._data()
