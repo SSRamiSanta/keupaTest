@@ -26,7 +26,7 @@ const buttonVariants = cva(
       accent:{
         zinc: "hover:bg-zinc-200 hover:text-zinc-800",
         slate: "hover:bg-slate-200 hover:text-slate-800",
-        purple: "hover:bg-purple-50 hover:text-purple-800",
+        purple: "hover:bg-purple-50 hover:text-white-800",
         teal: "hover:bg-teal-50 hover:text-teal-800",
         indigo: "hover:bg-indigo-50 hover:text-indigo-800",
         sky: "hover:bg-sky-50 hover:text-sky-800",
@@ -41,7 +41,7 @@ const buttonVariants = cva(
       activeAccent:{
         zinc: "bg-zinc-200 text-zinc-800",
         slate: "bg-slate-200 text-slate-800",
-        purple: "bg-purple-50 text-purple-800",
+        purple: "hover:bg-purple-600 hover:text-white hover:-translate-y-1",
         teal: "bg-teal-50 text-teal-800",
         indigo: "bg-indigo-50 text-indigo-800",
         sky: "bg-sky-50 text-sky-800",
@@ -56,7 +56,7 @@ const buttonVariants = cva(
       tone:{
         zinc: "bg-zinc-700 text-zinc-50 hover:bg-zinc-800",
         slate: "bg-slate-700 text-slate-50 hover:bg-slate-800",
-        purple: "bg-purple-700 text-purple-50 hover:bg-purple-800",
+        purple: "bg-white/90 text-purple-700 transition duration-300",
         teal: "bg-teal-700 text-teal-50 hover:bg-teal-800",
         indigo: "bg-indigo-700 text-indigo-50 hover:bg-indigo-800",
         light: "bg-slate-100 text-slate-700 hover:bg-slate-400 hover:text-slate-50",
